@@ -38,7 +38,7 @@ const tonny = {
 ### 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TonnyMusembi&bg_color=00000000&color=42b883&line=42b883&point=ffffff&area=true&hide_border=true" alt="Contribution graph"/>
+  <img src="https://ghchart.rshah.org/42b883/TonnyMusembi" alt="Tonny's GitHub contribution chart"/>
 </p>
 
 <p align="center"><sub>⭐ Thanks for visiting — let's build something great together!</sub></p>
