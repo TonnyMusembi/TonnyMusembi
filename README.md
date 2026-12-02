@@ -35,10 +35,6 @@ const tonny = {
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,vue,nuxtjs,pinia,tailwind,vite,nodejs,go,fastapi,mysql,redis,rabbitmq,docker,kubernetes,git,pnpm,vim&perline=9" alt="Skills"/></a>
 </p>
 
-### 📈 Activity
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/42b883/TonnyMusembi" alt="Tonny's GitHub contribution chart"/>
-</p>
 
 <p align="center"><sub>⭐ Thanks for visiting — let's build something great together!</sub></p>
