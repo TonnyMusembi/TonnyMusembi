@@ -1,53 +1,61 @@
-### Hi there 👋
-
-Hi, I'm Tonny Musembi !, A passionate Full Stack Web Developer 🚀 from Kenya.
-
-:computer: 𝑺𝒆𝒏𝒊𝒐𝒓 𝑭𝒓𝒐𝒏𝒕-𝒆𝒏𝒅 𝑬𝒏𝒈𝒊𝒏𝒆𝒆𝒓, 𝒄𝒖𝒓𝒓𝒆𝒏𝒕𝒍𝒚 𝒃𝒂𝒔𝒆𝒅 𝒊𝒏 Kenya. 
-
-💻  Passionate about Vue.js 💚
-
-:vulcan_salute: 𝑰 am a passionate  𝑱𝒂𝒗𝒂𝑺𝒄𝒓𝒊𝒑𝒕 Engineer, 𝒂𝒏𝒅  𝒂 𝑽𝒖𝒆.𝒋𝒔 𝒏𝒆𝒓𝒅. 
-
-🧮  Data Analyst.
-
-🌱 I’m currently learning  Go.
-
-
-
-## 🌐 Let's Connect
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/TonnymusembiJ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tonny-musembi-30a333181/)
-
-**Languages and Tools:**  
-
+<h1 align="center">Hi there, I'm Tonny Musembi 👋</h1>
+<h3 align="center">Senior Frontend Engineer · Full Stack Developer · Data Analyst — based in Kenya 🇰🇪</h3>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,kubernetes,docker,vim,vue,go,nodejs,nuxtjs,tailwind,mysql,js,pinia,pnpm,rabbitmq,redis,vite,fastapi"/>
-  </a>
+  <a href="https://twitter.com/TonnymusembiJ"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
+  <a href="https://www.linkedin.com/in/tonny-musembi-30a333181/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=TonnyMusembi&style=for-the-badge&color=42b883" alt="Profile views"/>
 </p>
 
+---
 
+## 🚀 About Me
 
+I build fast, clean, user-focused web applications from the interface to the API. My home is the **JavaScript ecosystem**, and I'm especially passionate about **Vue.js** 💚. I enjoy turning complex problems into simple, maintainable code.
 
+- 💻 **Senior Frontend Engineer** specialising in Vue 3, Nuxt, Pinia and Vite
+- 🛠️ **Full Stack**: Node.js and FastAPI backends with MySQL and Redis
+- 🧮 **Data Analyst**: turning raw data into useful insights
+- ☁️ **DevOps-minded**: containerising and shipping with Docker and Kubernetes
+- 🌱 **Currently learning:** Go, building APIs with Gin + MySQL
+- 🤝 **Open to:** collaborating on Vue, Nuxt or Go projects
+- 📫 **Reach me:** via [LinkedIn](https://www.linkedin.com/in/tonny-musembi-30a333181/) or [Twitter](https://twitter.com/TonnymusembiJ)
 
+---
 
+## 🧰 Tech Stack
 
+**Frontend**
 
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,vue,nuxtjs,pinia,tailwind,vite" alt="Frontend"/></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!--
-**TonnyMusembi/TonnyMusembi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend & Data**
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,go,fastapi,mysql,redis,rabbitmq" alt="Backend"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**DevOps & Tools**
+
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,docker,kubernetes,pnpm,vim" alt="Tools"/></a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TonnyMusembi&show_icons=true&hide_border=true&theme=transparent&title_color=42b883&icon_color=42b883" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TonnyMusembi&layout=compact&hide_border=true&theme=transparent&title_color=42b883" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TonnyMusembi&hide_border=true&theme=transparent&ring=42b883&fire=42b883&currStreakLabel=42b883" alt="GitHub streak"/>
+</p>
+
+---
+
+<p align="center"><i>"Simplicity is the soul of efficiency."</i> — thanks for stopping by! ⭐</p>
