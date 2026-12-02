@@ -23,7 +23,7 @@ const tonny = {
 
   favouriteFramework: "Vue.js 💚",
   currentlyLearning: "Go 🐹",
-  openTo: "Collaborating on Vue, Nuxt & Go projects",
+  openTo: "Collaborating on Vue, Python ,Javascript,Nuxt & Go projects",
 };
 ```
 
