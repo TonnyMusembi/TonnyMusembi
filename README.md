@@ -12,7 +12,7 @@
 
 ```js
 const tonny = {
-  role: "Senior Frontend Engineer",
+  role: "Senior Software Engineer",
   alsoDoes: ["Full Stack Development", "Data Analysis"],
   location: "Kenya 🇰🇪",
 
