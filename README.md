@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Tonny+Musembi+%F0%9F%91%8B;Senior+Frontend+Engineer;Vue.js+Enthusiast+%F0%9F%92%9A;Full+Stack+Developer+%7C+Data+Analyst;Currently+learning+Go+%F0%9F%90%B9" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Tonny+Musembi+%F0%9F%91%8B;Senior+Software+Engineer;Vue.js+Enthusiast+%F0%9F%92%9A;Full+Stack+Developer+%7C+Data+Analyst;Currently+learning+Go+%F0%9F%90%B9" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
